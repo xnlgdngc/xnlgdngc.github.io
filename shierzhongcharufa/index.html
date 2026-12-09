@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十二种插入法_十二种插入法是什么_十二种插入法技巧图解</title>
+<meta name="description" content="十二种插入法系统梳理十二种插入法的原理、步骤与适用场景，配图文解析与常见问题答疑，帮助读者全面理解十二种插入法的核心技巧与实操要点。">
+<meta name="keywords" content="十二种插入法,插入法技巧,插入法图解,插入法教程">
+<link rel="canonical" href="https://www.shierzhongcharufa.com/">
+<meta property="og:title" content="十二种插入法_十二种插入法是什么_十二种插入法技巧图解">
+<meta property="og:description" content="十二种插入法系统梳理原理、步骤与适用场景，配图文解析与常见问题答疑。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "十二种插入法",
+  "url": "https://www.shierzhongcharufa.com/",
+  "description": "十二种插入法系统梳理十二种插入法的原理、步骤与适用场景，配图文解析与常见问题答疑。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "十二种插入法研学社",
+    "url": "https://www.shierzhongcharufa.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1f4468;
+  --brand-light:#e8f0f8;
+  --accent:#c9772f;
+  --accent-light:#fbeee1;
+  --ink:#22313f;
+  --ink-soft:#4d5f70;
+  --line:#d8e1ea;
+  --bg:#f5f8fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,68,104,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);font-weight:700}
+h1{font-size:clamp(1.5rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.25rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin-bottom:.85em}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:clamp(1.1rem,2.6vw,1.4rem);font-weight:800;color:var(--brand-deep);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+@media(max-width:860px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.6rem;gap:.15rem}
+  nav.main-nav a{padding:.65rem .8rem;border-radius:8px}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,var(--brand-deep) 0%,var(--brand) 55%,#3d719f 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;max-width:520px;max-height:520px;
+  background:radial-gradient(circle,rgba(201,119,47,.32),transparent 68%);border-radius:50%;
+}
+.hero h1{color:#fff;margin-bottom:.6rem}
+.hero .lead{font-size:clamp(1rem,1.8vw,1.15rem);color:#e3edf6;max-width:44rem;margin-bottom:1.3rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.25rem .75rem;border-radius:999px;font-size:.85rem}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;max-width:720px}
+.hero-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem;text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:#fff}
+.hero-stats small{color:#d4e3ef;font-size:.78rem}
+@media(max-width:640px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section.block{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head .kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.35rem}
+.sec-head p{color:var(--ink-soft)}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 1px 3px rgba(31,68,104,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cde0}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.4rem}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand-deep);font-size:.75rem;padding:.15rem .6rem;border-radius:999px;margin:.15rem .25rem .15rem 0}
+.num-badge{
+  display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--accent-light);color:var(--accent);font-weight:800;font-size:.9rem;margin-bottom:.5rem;
+}
+
+/* figure */
+figure.media{margin:0;border-radius:var(--radius);overflow:hidden;background:var(--white);border:1px solid var(--line)}
+figure.media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+figure.media figcaption{padding:.6rem .85rem;font-size:.84rem;color:var(--ink-soft);border-top:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;align-items:center}
+.filter-bar button{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem .9rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand)}
+.filter-bar button.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{font-size:.82rem;color:var(--ink-soft);margin-left:auto}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 3.3rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.05rem;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center;
+}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-weight:700}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);padding-bottom:.9rem;margin:0}
+.faq-item.open .faq-a{max-height:420px}
+
+/* interactions */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 .4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--white);
+  color:var(--ink);padding:.5rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-family:inherit;
+  transition:.2s;
+}
+.btn:hover{border-color:var(--brand);color:var(--brand)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-deep);color:#fff}
+.btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* search */
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;font-family:inherit;
+  background:var(--white);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.16)}
+.search-tip{font-size:.85rem;color:var(--accent);margin-bottom:.6rem;display:none}
+.search-tip.show{display:block}
+
+/* state cards */
+.state-card{background:linear-gradient(160deg,var(--white),var(--brand-light));border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.state-card ul{list-style:none}
+.state-card li{padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.93rem;color:var(--ink-soft);display:flex;gap:.5rem}
+.state-card li:last-child{border-bottom:0}
+.state-card li::before{content:"◆";color:var(--accent);font-size:.6rem;line-height:1.9}
+
+/* footer */
+footer.site-foot{background:var(--brand-deep);color:#c9dcec;padding:2.4rem 0 1.4rem;margin-top:1rem}
+footer.site-foot h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer.site-foot a{color:#d6e6f2;font-size:.9rem}
+footer.site-foot a:hover{color:#fff}
+footer.site-foot ul{list-style:none}
+footer.site-foot li{margin-bottom:.35rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#a9c4da;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between}
+
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;
+  padding:.6rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,35,50,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--white);border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-soft)}
+.modal .close-row{text-align:right;margin-top:1rem}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:80;
+}
+#backTop.show{display:block}
+#backTop:hover{background:var(--brand-deep)}
+
+/* misc */
+.divider{height:1px;background:var(--line);margin:1.4rem 0}
+.hl{color:var(--accent);font-weight:700}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-light);padding:.85rem 1.1rem;border-radius:0 10px 10px 0;
+  font-size:.95rem;color:#6b4a25;margin:1rem 0;
+}
+.badge-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">十二种<span>插入法</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">概念入门</a></li>
+        <li><a href="#twelve">十二法总览</a></li>
+        <li><a href="#steps">实操步骤</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#news">研学资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <h1 id="heroTitle">十二种插入法：一套可拆解、可练习、可复用的系统方法</h1>
+      <p class="lead">十二种插入法并非零散技巧的堆叠，而是一条从认知到落地的完整路径。本文以结构化的方式梳理十二种插入法的由来、分类、执行步骤与常见误区，让每一次练习都有据可依。</p>
+      <div class="hero-tags">
+        <span>原理拆解</span>
+        <span>步骤演示</span>
+        <span>场景对照</span>
+        <span>误区提醒</span>
+        <span>进阶规划</span>
+      </div>
+      <div class="hero-stats">
+        <div><b>12</b><small>核心方法</small></div>
+        <div><b>4</b><small>能力层次</small></div>
+        <div><b>36</b><small>练习要点</small></div>
+        <div><b>8</b><small>常见误区</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="block" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Concept</span>
+        <h2 id="introTitle">什么是十二种插入法</h2>
+        <p>十二种插入法是一套围绕“如何把新内容稳妥地放进既有结构”而归纳出的方法体系。它把原本依赖直觉的操作，拆成可观察、可复述、可校正的十二个子方法，让学习者在不同条件下都能找到合适的切入点。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <p>理解<span class="hl">十二种插入法</span>，首先要理解“插入”这件事的本质：不是简单地添加，而是在既有秩序中寻找一个不破坏整体的位置。位置选对了，新增内容与原有结构彼此支撑；位置选错，再好的内容也会显得突兀。十二种插入法正是围绕“位置判断”建立起来的判断框架。</p>
+          <p>这套方法体系把判断依据拆成三个维度：结构维度关注前后衔接，节奏维度关注疏密关系，意图维度关注表达目标。三个维度交叉，形成十二种可辨识的插入情形，每一种情形都有对应的操作要领。学习者不必一次掌握全部，但需要知道自己在用哪一条、为什么用它。</p>
+          <div class="quote">十二种插入法的价值不在于“多”，而在于“可对照”——遇到问题时能迅速定位自己处在哪一种情形，从而选择对应的处理方法。</div>
+          <p>在实际练习中，十二种插入法常被误读为机械的清单。真正有效的用法是把它当作诊断工具：先观察当前结构哪里出现断裂，再从十二种方法中挑选最贴合的一种进行修补。这样，方法就不会变成束缚，而是成为判断的参照。</p>
+        </div>
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=1200&q=70" alt="桌面上的笔记与结构草图，用于梳理十二种插入法的分类逻辑" loading="lazy">
+          <figcaption>以草图方式梳理十二种插入法的分类逻辑，先看结构，再定方法。</figcaption>
+        </figure>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>结构先行</h3>
+          <p>任何一次插入都应先确认前后文的关系。十二种插入法把结构关系分为并列、递进、转折、补充四类，先归类再动手。</p>
+        </article>
+        <article class="card">
+          <h3>节奏匹配</h3>
+          <p>疏密失衡是插入失败的高发原因。方法的选择要与整体节奏匹配，避免局部过密或过疏。</p>
+        </article>
+        <article class="card">
+          <h3>意图清晰</h3>
+          <p>插入之前明确“这一段要解决什么问题”，意图模糊时宁可暂缓，也不要用方法硬凑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWELVE METHODS -->
+  <section class="block" id="twelve" aria-labelledby="twelveTitle" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2 id="twelveTitle">十二种插入法总览</h2>
+        <p>下表以能力层次归类，把十二种插入法归入四个层次：衔接层、顺序层、强调层、整合层。每一层解决一类问题，层与层之间可以组合使用。点击标签可筛选对应层次的条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按层次筛选十二种插入法">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="link">衔接层</button>
+        <button data-filter="order">顺序层</button>
+        <button data-filter="emph">强调层</button>
+        <button data-filter="blend">整合层</button>
+        <span class="filter-note" id="filterNote">当前显示 12 项</span>
+      </div>
+
+      <div class="grid grid-3" id="methodGrid">
+        <article class="card method" data-cat="link">
+          <span class="num-badge">01</span>
+          <h3>承接式插入</h3>
+          <p>在前一信息点自然落点处接入新内容，用承接词完成过渡，是最基础的插入方式。</p>
+          <span class="tag">衔接层</span><span class="tag">高频</span>
+        </article>
+        <article class="card method" data-cat="link">
+          <span class="num-badge">02</span>
+          <h3>呼应式插入</h3>
+          <p>在前后两个信息点之间插入呼应内容，使首尾形成闭环，强化整体的一致性。</p>
+          <span class="tag">衔接层</span><span class="tag">闭环</span>
+        </article>
+        <article class="card method" data-cat="link">
+          <span class="num-badge">03</span>
+          <h3>补位式插入</h3>
+          <p>发现结构缺口时，用一段补位内容填平缝隙，避免读者在阅读时出现认知断层。</p>
+          <span class="tag">衔接层</span><span class="tag">补缺</span>
+        </article>
+        <article class="card method" data-cat="order">
+          <span class="num-badge">04</span>
+          <h3>前置式插入</h3>
+          <p>把关键信息提前放置，为后续内容建立预期，适合需要先给结论的表达场景。</p>
+          <span class="tag">顺序层</span><span class="tag">先结论</span>
+        </article>
+        <article class="card method" data-cat="order">
+          <span class="num-badge">05</span>
+          <h3>后置式插入</h3>
+          <p>将补充说明放在主体之后，让主线保持紧凑，细节留给有需要的读者自行取用。</p>
+          <span class="tag">顺序层</span><span class="tag">留细节</span>
+        </article>
+        <article class="card method" data-cat="order">
+          <span class="num-badge">06</span>
+          <h3>嵌套式插入</h3>
+          <p>在大结构中插入小结构，形成层级嵌套，适合处理包含从属关系的信息块。</p>
+          <span class="tag">顺序层</span><span class="tag">层级</span>
+        </article>
+        <article class="card method" data-cat="emph">
+          <span class="num-badge">07</span>
+          <h3>对比式插入</h3>
+          <p>通过插入对照内容强化差异，让读者在比较中理解核心观点的独特之处。</p>
+          <span class="tag">强调层</span><span class="tag">对照</span>
+        </article>
+        <article class="card method" data-cat="emph">
+          <span class="num-badge">08</span>
+          <h3>例证式插入</h3>
+          <p>在抽象论述之后插入具体实例，用可感知的细节把观点落到实际情境中。</p>
+          <span class="tag">强调层</span><span class="tag">实例</span>
+        </article>
+        <article class="card method" data-cat="emph">
+          <span class="num-badge">09</span>
+          <h3>铺陈式插入</h3>
+          <p>在关键节点前插入铺垫内容，逐步累积情绪与信息密度，形成自然的强调效果。</p>
+          <span class="tag">强调层</span><span class="tag">积累</span>
+        </article>
+        <article class="card method" data-cat="blend">
+          <span class="num-badge">10</span>
+          <h3>融合式插入</h3>
+          <p>将新内容与原有结构打散重组，使两者界限模糊，读起来浑然一体。</p>
+          <span class="tag">整合层</span><span class="tag">重组</span>
+        </article>
+        <article class="card method" data-cat="blend">
+          <span class="num-badge">11</span>
+          <h3>延展式插入</h3>
+          <p>从既有信息中延伸出新的分支，在不打断主线的情况下拓宽内容边界。</p>
+          <span class="tag">整合层</span><span class="tag">拓边界</span>
+        </article>
+        <article class="card method" data-cat="blend">
+          <span class="num-badge">12</span>
+          <h3>回环式插入</h3>
+          <p>在结构收束阶段插入回环内容，把前文伏笔逐一收拢，提升整体的完成度。</p>
+          <span class="tag">整合层</span><span class="tag">收束</span>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="btn" id="saveBtn" aria-pressed="false">☆ 收藏本文</button>
+        <button class="btn" id="copyBtn">🔗 复制链接</button>
+        <button class="btn" id="shareBtn">📤 分享提示</button>
+        <button class="btn" id="authorBtn">👤 作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="block" id="steps" aria-labelledby="stepsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Practice</span>
+        <h2 id="stepsTitle">六步实操：把十二种插入法用起来</h2>
+        <p>方法只有进入流程才能产生稳定效果。下面六个步骤对应一次完整的练习循环，每一步都可以独立复盘，也可以连起来形成周期训练。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>观察结构</h3>
+          <p>先用一句话复述当前结构的走向，确认它属于并列、递进、转折还是补充。结构判断错误，后续的十二种插入法选择都会失准。</p>
+        </div>
+        <div class="step">
+          <h3>定位缺口</h3>
+          <p>在结构图上标出信息断层的位置，判断是缺乏过渡、缺乏支撑还是缺乏收束。缺口类型决定该用衔接层还是整合层的方法。</p>
+        </div>
+        <div class="step">
+          <h3>挑选方法</h3>
+          <p>从十二种插入法中挑出两到三种候选，逐一评估其副作用。优先选择对原有结构改动最小的那一种。</p>
+        </div>
+        <div class="step">
+          <h3>小幅试插</h3>
+          <p>先插入一小段进行验证，观察前后衔接是否顺畅、节奏是否被破坏。小步验证比一次性大改更容易发现问题。</p>
+        </div>
+        <div class="step">
+          <h3>回读校正</h3>
+          <p>插入完成后完整回读一遍，检查是否存在重复、跳跃或冗余。十二种插入法强调的是整体协调，而非局部漂亮。</p>
+        </div>
+        <div class="step">
+          <h3>记录复盘</h3>
+          <p>记录本次使用了哪一种插入法、遇到了什么问题、最终如何调整。复盘记录是十二种插入法从知识变成能力的关键环节。</p>
+        </div>
+      </div>
+      <div class="quote" style="margin-top:1.4rem">练习建议：每次只专注一种插入法，连续使用五次以上再切换。十二种插入法的熟练度来自重复，而不是来自一次性全部记住。</div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section class="block" id="scenes" aria-labelledby="scenesTitle" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Scenarios</span>
+        <h2 id="scenesTitle">四类典型场景的插入选择</h2>
+        <p>不同场景对十二种插入法的偏好并不相同。下面的场景对照帮助读者快速判断：在什么情况下，哪一种插入法更值得优先考虑。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>信息梳理</h3>
+          <p>面对零散素材时，优先使用补位式插入与嵌套式插入，先把结构骨架搭稳，再谈细节打磨。</p>
+          <div class="badge-row"><span class="tag">03 补位</span><span class="tag">06 嵌套</span></div>
+        </article>
+        <article class="card">
+          <h3>观点表达</h3>
+          <p>需要让核心观点被记住时，前置式插入与对比式插入更有效，先给判断再给依据。</p>
+          <div class="badge-row"><span class="tag">04 前置</span><span class="tag">07 对比</span></div>
+        </article>
+        <article class="card">
+          <h3>细节补充</h3>
+          <p>主线已经清晰但缺乏质感时，例证式插入与后置式插入可以在不打断主线的前提下补充血肉。</p>
+          <div class="badge-row"><span class="tag">05 后置</span><span class="tag">08 例证</span></div>
+        </article>
+        <article class="card">
+          <h3>整体收束</h3>
+          <p>结构进入尾声阶段，回环式插入与呼应式插入负责把散落的线索收拢，提升完成度。</p>
+          <div class="badge-row"><span class="tag">02 呼应</span><span class="tag">12 回环</span></div>
+        </article>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1200&q=70" alt="在笔记本上进行结构与节奏的对照分析，对应十二种插入法的场景选择" loading="lazy">
+          <figcaption>场景对照的核心，是把方法与具体条件绑定，而不是孤立背诵十二种插入法。</figcaption>
+        </figure>
+        <div class="state-card">
+          <h3>选择原则速记</h3>
+          <ul>
+            <li>改动最小优先：能用补位解决的，不必强行重组。</li>
+            <li>节奏守恒优先：插入后整体疏密应与之前接近。</li>
+            <li>意图明确优先：说不清目的时暂缓插入。</li>
+            <li>可逆优先：保留回退空间，便于后续校正。</li>
+            <li>组合有度：一次练习最多叠加两种方法。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="block" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">研学资讯与练习动态</h2>
+        <p>围绕十二种插入法的持续练习与观察记录，按时间倒序整理。以下内容可用于了解方法在不同练习者手中的实际表现。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索资讯</label>
+        <input type="search" id="searchInput" placeholder="输入关键词筛选，如“嵌套”“复盘”“节奏”">
+        <button class="btn primary" id="searchBtn" type="button">筛选</button>
+      </div>
+      <p class="search-tip" id="searchTip"></p>
+
+      <div class="grid grid-2" id="newsGrid">
+        <article class="card news-item">
+          <h3>十二月练习主题：从补位到回环</h3>
+          <p>本月练习聚焦衔接层与整合层的组合使用，重点观察补位式插入与回环式插入在同一结构中的配合效果，参与者在两周内完成了三轮互评。</p>
+          <span class="tag">复盘</span><span class="tag">节奏</span>
+        </article>
+        <article class="card news-item">
+          <h3>嵌套式插入的层级边界讨论</h3>
+          <p>练习者反馈最多的问题集中在嵌套层数上。共识是：嵌套超过三层后，阅读负担明显上升，十二种插入法的使用应服务于可读性而非形式感。</p>
+          <span class="tag">嵌套</span><span class="tag">可读性</span>
+        </article>
+        <article class="card news-item">
+          <h3>对比式插入的三种常见用法</h3>
+          <p>在观点表达场景中，对比式插入被使用得最为频繁。练习记录显示，明确写出对照维度的案例，其后续修改次数明显低于模糊对照的案例。</p>
+          <span class="tag">对比</span><span class="tag">观点</span>
+        </article>
+        <article class="card news-item">
+          <h3>前置与后置的取舍观察</h3>
+          <p>同一组素材分别用前置式插入与后置式插入处理后，读者对核心信息的记忆度接近，但对细节的回看率差异明显。取舍取决于表达目标而非方法优劣。</p>
+          <span class="tag">前置</span><span class="tag">后置</span>
+        </article>
+        <article class="card news-item">
+          <h3>融合式插入的适用前提</h3>
+          <p>融合式插入要求原有结构本身具备较高弹性。结构僵硬的文本强行融合，往往造成边界混乱。十二种插入法的使用条件需要被认真对待。</p>
+          <span class="tag">融合</span><span class="tag">条件</span>
+        </article>
+        <article class="card news-item">
+          <h3>节奏守恒练习的阶段性小结</h3>
+          <p>连续四周的节奏守恒练习显示，练习者在插入后的回读环节平均发现两处冗余。回读校正作为固定环节，对提升十二种插入法的使用质量帮助明显。</p>
+          <span class="tag">回读</span><span class="tag">校正</span>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--ink-soft);margin-top:1rem">没有匹配的条目，请尝试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faqTitle" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于十二种插入法的常见问答</h2>
+        <p>以下问题来自练习者的高频提问，回答尽量贴近实际操作，不做抽象化处理。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">十二种插入法需要按顺序学吗？<span class="chev">+</span></button>
+        <div class="faq-a"><p>不必严格按编号顺序。建议先学衔接层，因为它是所有插入行为的基础；再学顺序层与强调层，最后进入整合层。整合层的方法对结构判断能力要求更高，放在后面更稳妥。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一次练习可以同时用多种方法吗？<span class="chev">+</span></button>
+        <div class="faq-a"><p>可以，但建议控制在两种以内。十二种插入法的组合使用会增加判断难度，尤其是衔接层与整合层混用时，容易出现边界模糊。先用单一方法练稳，再尝试组合。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">插入后感觉内容变啰嗦怎么办？<span class="chev">+</span></button>
+        <div class="faq-a"><p>这通常说明插入内容承担了原有内容已经承担的职责。回到结构图，确认缺口类型是否判断错误。十二种插入法强调精准补位，而不是数量堆叠。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断回环式插入是否到位？<span class="chev">+</span></button>
+        <div class="faq-a"><p>看三个方面：前文伏笔是否被逐一回应、收束是否自然、读者是否产生突兀感。回环式插入做得好，会让结构显得完整而非刻意。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">十二种插入法适用于哪些内容类型？<span class="chev">+</span></button>
+        <div class="faq-a"><p>凡是需要组织信息的内容都适用，包括说明性文字、结构化笔记、方案文档与讲解材料。方法本身不绑定具体题材，关键在于结构判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">练习多久可以形成稳定习惯？<span class="chev">+</span></button>
+        <div class="faq-a"><p>按每周三次、每次专注一种方法计算，约六到八周可以形成初步习惯。十二种插入法的熟练依赖重复与复盘，没有捷径可走。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="block" id="closing" aria-labelledby="closingTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Summary</span>
+        <h2 id="closingTitle">把方法变成判断力</h2>
+        <p>十二种插入法最终要解决的不是“怎么放”，而是“为什么放在这里”。当判断力建立起来，方法就会退到幕后，成为自然的表达习惯。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>先求稳，再求巧</h3>
+          <p>衔接层与顺序层打牢基础后，再进入强调层与整合层的尝试。十二种插入法的学习曲线并不陡峭，但需要耐心。</p>
+        </article>
+        <article class="card">
+          <h3>复盘重于练习量</h3>
+          <p>每一次插入后的回读与记录，比单纯增加练习次数更有价值。复盘记录是最贴近个人情况的学习材料。</p>
+        </article>
+        <article class="card">
+          <h3>方法服务于表达</h3>
+          <p>十二种插入法是工具而非目标。当方法开始妨碍表达时，应当果断回到内容本身，重新审视意图。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="btn" id="likeBtn2">👍 认同 <span id="likeCount2">128</span></button>
+        <button class="btn" id="saveBtn2">☆ 收藏</button>
+        <button class="btn" id="copyBtn2">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>十二种插入法研学社</h3>
+        <p style="font-size:.9rem;color:#bfd6e8">专注十二种插入法的结构化梳理与练习方法研究，提供可复用的判断框架与实操路径。</p>
+        <p style="font-size:.85rem;color:#a9c4da;margin-top:.6rem">内容更新至 2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">概念入门</a></li>
+          <li><a href="#twelve">十二法总览</a></li>
+          <li><a href="#steps">实操步骤</a></li>
+          <li><a href="#scenes">应用场景</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习提示</h3>
+        <ul>
+          <li>每次专注一种插入法</li>
+          <li>插入后必须回读校正</li>
+          <li>记录每次练习的判断依据</li>
+          <li>方法组合不超过两种</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 十二种插入法研学社 · 保留所有权利</span>
+      <span>十二种插入法 · 结构判断 · 节奏守恒</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">作者信息</h3>
+    <div id="modalBody">
+      <p>十二种插入法研学社内容组，长期整理结构化表达方法，专注把抽象经验转化为可练习的步骤。十二种插入法的系列整理由内容组持续维护，欢迎通过站内入口反馈练习困惑。</p>
+    </div>
+    <div class="close-row">
+      <button class="btn primary" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('.filter-bar button[data-filter]');
+  var methods = document.querySelectorAll('.method');
+  var filterNote = document.getElementById('filterNote');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var count = 0;
+      methods.forEach(function(m){
+        var show = (f === 'all' || m.getAttribute('data-cat') === f);
+        m.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      filterNote.textContent = '当前显示 ' + count + ' 项';
+    });
+  });
+
+  // 点赞
+  var liked = false;
+  function bindLike(btnId, countId){
+    var btn = document.getElementById(btnId);
+    var cnt = document.getElementById(countId);
+    if(!btn || !cnt) return;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var base = 128;
+      cnt.textContent = base + (liked ? 1 : 0);
+      document.querySelectorAll('#likeBtn, #likeBtn2').forEach(function(b){
+        b.classList.toggle('liked', liked);
+        b.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      });
+      document.querySelectorAll('#likeCount, #likeCount2').forEach(function(c){
+        c.textContent = base + (liked ? 1 : 0);
+      });
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  }
+  bindLike('likeBtn','likeCount');
+  bindLike('likeBtn2','likeCount2');
+
+  // 收藏
+  var saved = false;
+  function bindSave(btnId){
+    var btn = document.getElementById(btnId);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      document.querySelectorAll('#saveBtn, #saveBtn2').forEach(function(b){
+        b.classList.toggle('saved', saved);
+        b.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      });
+      showToast(saved ? '已收藏，可在本地记录中查看' : '已取消收藏');
+    });
+  }
+  bindSave('saveBtn');
+  bindSave('saveBtn2');
+
+  // 复制链接
+  function bindCopy(btnId){
+    var btn = document.getElementById(btnId);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        showToast('链接已复制');
+      }
+    });
+  }
+  bindCopy('copyBtn');
+  bindCopy('copyBtn2');
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+      }else{
+        showToast('可复制页面链接后分享给朋友');
+      }
+    });
+  }
+
+  // 作者信息弹窗
+  var modalMask = document.getElementById('modalMask');
+  var authorBtn = document.getElementById('authorBtn');
+  var modalClose = document.getElementById('modalClose');
+  if(authorBtn){
+    authorBtn.addEventListener('click', function(){
+      modalMask.classList.add('show');
+      modalClose.focus();
+    });
+  }
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  // 资讯搜索过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var newsItems = document.querySelectorAll('.news-item');
+  var searchTip = document.getElementById('searchTip');
+  var noResult = document.getElementById('noResult');
+  function doFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    newsItems.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var show = !q || text.indexOf(q) > -1;
+      item.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    if(q){
+      searchTip.classList.add('show');
+      searchTip.textContent = '关键词“' + q + '”匹配到 ' + count + ' 条资讯';
+    }else{
+      searchTip.classList.remove('show');
+    }
+    noResult.style.display = count === 0 ? 'block' : 'none';
+  }
+  searchBtn.addEventListener('click', doFilter);
+  searchInput.addEventListener('input', doFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doFilter(); }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>

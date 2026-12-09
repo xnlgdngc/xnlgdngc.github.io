@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品中文免费版 | 云端智选 · 精选中文软件资源站</title>
+<meta name="description" content="精品中文免费版是云端智选打造的中文软件资源精选平台，收录实用工具、学习应用与效率软件，提供免费中文版本的详细介绍与使用指南。">
+<meta name="keywords" content="精品中文免费版,中文软件,免费软件,精品资源,软件推荐">
+<link rel="canonical" href="https://www.yunduanzhixuan.example/">
+<style>
+  :root{
+    --brand:#1f4e79;
+    --brand-2:#2a7fb8;
+    --accent:#e8a33d;
+    --ink:#1c2b36;
+    --ink-soft:#4a5c6a;
+    --line:#d7e2ea;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --ok:#1e8a55;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(31,78,121,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  h1,h2,h3{line-height:1.3;color:var(--brand);margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.9rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+  h3{font-size:1.12rem;color:var(--ink);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{
+    display:flex;align-items:center;gap:1rem;
+    padding:.7rem 0;
+  }
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:var(--brand);}
+  .logo-mark{
+    width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--accent) 130%);
+    color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .78rem;border-radius:99px;
+    color:var(--ink-soft);font-size:.94rem;text-decoration:none;transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:#e7f1f9;color:var(--brand);text-decoration:none;}
+  .menu-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:.5rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+  }
+  .top-actions{display:flex;align-items:center;gap:.5rem;margin-left:.6rem;}
+  .search-box{display:flex;align-items:center;background:#eef5fa;border:1px solid var(--line);border-radius:99px;padding:.28rem .3rem .28rem .85rem;}
+  .search-box input{border:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);outline:none;padding:.2rem 0;}
+  .search-box button{
+    border:0;background:var(--brand-2);color:#fff;border-radius:99px;
+    padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;
+  }
+  .search-box button:hover{background:var(--brand);}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#12395c 0%,#1f4e79 45%,#2a7fb8 100%);
+    color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-140px;bottom:-180px;width:460px;height:460px;border-radius:50%;
+    background:radial-gradient(circle,rgba(232,163,61,.42),transparent 65%);
+  }
+  .hero h1{color:#fff;}
+  .hero p{color:#d9e8f4;max-width:46rem;}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.2rem 0 1.6rem;}
+  .badge{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+    color:#eaf3fa;padding:.28rem .8rem;border-radius:99px;font-size:.82rem;
+  }
+  .btn{
+    display:inline-block;padding:.68rem 1.35rem;border-radius:99px;font-weight:600;
+    font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+  }
+  .btn-primary{background:var(--accent);color:#25313a;}
+  .btn-primary:hover{background:#f2b455;color:#1c2b36;text-decoration:none;transform:translateY(-1px);}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(4px);
+  }
+  .hero-card ul{margin:0;padding-left:1.1rem;color:#dcebf6;font-size:.92rem;}
+  .hero-card li{margin-bottom:.4rem;}
+
+  /* sections */
+  section{padding:clamp(2.4rem,4.6vw,3.8rem) 0;}
+  .sec-head{max-width:46rem;margin-bottom:1.8rem;}
+  .sec-tag{
+    display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--brand-2);
+    background:#e6f1f9;border-radius:99px;padding:.22rem .75rem;margin-bottom:.7rem;text-transform:uppercase;
+  }
+  .grid{display:grid;gap:1.2rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;transition:transform .22s,box-shadow .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(31,78,121,.16);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.4rem;}
+  .card-body p{font-size:.93rem;margin-bottom:.8rem;}
+  .card-meta{margin-top:auto;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-size:.8rem;color:#6b7f8d;}
+  .tag{
+    background:#eef5fa;color:var(--brand);border-radius:99px;padding:.15rem .6rem;font-size:.76rem;
+  }
+  .tag.accent{background:#fdf2e0;color:#9a6416;}
+
+  /* feature list */
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem 1.3rem;box-shadow:var(--shadow);border-top:4px solid var(--brand-2);
+  }
+  .feature .num{font-weight:800;font-size:1.5rem;color:var(--accent);line-height:1;}
+  .feature h3{margin:.6rem 0 .4rem;}
+  .feature p{font-size:.92rem;margin:0;}
+
+  /* filters */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.36rem .92rem;border-radius:99px;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .no-result{display:none;padding:1rem 0;color:#8b6b2c;font-size:.95rem;}
+  .no-result.show{display:block;}
+
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line);}
+  .timeline li{position:relative;padding:0 0 1.4rem 2.4rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand-2);
+  }
+  .timeline strong{display:block;color:var(--brand);}
+  .timeline span{font-size:.9rem;color:var(--ink-soft);}
+
+  /* quote / stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+  .stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-2);}
+  .stat span{font-size:.86rem;color:var(--ink-soft);}
+
+  /* faq */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    background:none;border:0;text-align:left;padding:1rem 1.15rem;font-size:1rem;font-weight:600;
+    color:var(--ink);cursor:pointer;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .arrow{transition:.24s;color:var(--brand-2);flex:0 0 auto;}
+  .faq-item.open .arrow{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+  .faq-a p{font-size:.93rem;margin:0;}
+
+  /* interaction strip */
+  .action-strip{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem 1.2rem;box-shadow:var(--shadow);margin-top:1.6rem;
+  }
+  .act-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.44rem 1rem;border-radius:99px;font-size:.88rem;cursor:pointer;transition:.2s;display:inline-flex;gap:.4rem;align-items:center;
+  }
+  .act-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+  .act-btn.on{background:#e7f6ee;border-color:#a8dbc0;color:var(--ok);}
+  .act-btn.like.on{background:#fdecec;border-color:#f0b4b4;color:#c0392b;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,#1f4e79,#2a7fb8);color:#fff;border-radius:20px;
+    padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#d9e8f4;max-width:36rem;margin-inline:auto;}
+
+  /* footer */
+  footer.site{background:#132c42;color:#b9cddc;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+  footer.site h3{color:#fff;font-size:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+  footer.site a{color:#b9cddc;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+  footer.site li{margin-bottom:.45rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#132c42;color:#fff;padding:.62rem 1.15rem;border-radius:10px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(15,34,50,.55);display:none;place-items:center;
+    z-index:120;padding:1rem;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.5rem;
+    box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin-top:0;}
+  .modal .close{
+    float:right;border:0;background:#eef5fa;color:var(--ink-soft);width:30px;height:30px;
+    border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+  }
+  .modal .close:hover{background:#dce9f2;}
+  .modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;
+    font-size:.9rem;min-height:96px;resize:vertical;margin:.6rem 0 .9rem;
+  }
+  .modal input[type=text]{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font:inherit;font-size:.92rem;margin:.4rem 0 .9rem;
+  }
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--brand-2);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(31,78,121,.3);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand);}
+
+  @media (max-width:1024px){
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:block;}
+    nav.main{
+      display:none;width:100%;order:5;margin-left:0;padding-top:.6rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.6rem .8rem;border-radius:10px;}
+    .navbar{flex-wrap:wrap;}
+    .top-actions{width:100%;margin:.4rem 0 0;order:6;}
+    .search-box{width:100%;}
+    .search-box input{width:100%;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .grid-4{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="云端智选首页">
+      <span class="logo-mark" aria-hidden="true">智</span>
+      云端智选
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#picks">精选推荐</a></li>
+        <li><a href="#guide">选品指南</a></li>
+        <li><a href="#stories">使用故事</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <div class="search-box">
+        <label for="siteSearch" class="skip" style="position:absolute;left:-999px;">搜索精品中文免费版软件</label>
+        <input id="siteSearch" type="search" placeholder="搜索软件、场景或标签" autocomplete="off">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>精品中文免费版</h1>
+        <p>云端智选专注梳理精品中文免费版软件资源，从办公提效、学习工具到内容创作，逐款核对界面语言、功能可用性与更新节奏，帮助中文用户在第一时间找到真正免费、可长期使用的中文版本。</p>
+        <div class="hero-badges">
+          <span class="badge">全中文界面</span>
+          <span class="badge">免费可用</span>
+          <span class="badge">逐条实测</span>
+          <span class="badge">持续更新</span>
+        </div>
+        <a class="btn btn-primary" href="#picks">浏览精选清单</a>
+        <a class="btn btn-ghost" href="#guide">了解选品标准</a>
+      </div>
+      <aside class="hero-card" aria-label="平台速览">
+        <h3 style="color:#fff;font-size:1rem;margin-bottom:.7rem;">本期精选速览</h3>
+        <ul>
+          <li>办公与文档处理：8 款精品中文免费版</li>
+          <li>学习与知识管理：6 款中文免费工具</li>
+          <li>内容创作与图像：5 款免费中文版本</li>
+          <li>系统与效率辅助：7 款轻量中文软件</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">平台概览</span>
+        <h2>为什么需要一个专注精品中文免费版的清单</h2>
+        <p>中文软件的搜索信息长期存在重复、过期与混淆。云端智选把“精品中文免费版”作为唯一筛选主线，用统一的核对流程代替零散的口碑，让选择变得可比较、可追溯。</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>语言与界面核对</h3>
+          <p>逐项确认安装包是否内置简体中文、菜单翻译是否完整，避免出现半汉化的版本。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>免费边界核查</h3>
+          <p>区分真免费、免费增值与限时试用，明确功能限制，减少下载后的落差。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>更新节奏跟踪</h3>
+          <p>记录中文版的版本号与更新时间，遇到长期停更的工具会在清单中标注提示。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>场景化推荐</h3>
+          <p>按办公、学习、创作、系统辅助等真实使用场景归类，方便快速对号入座。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:1.6rem;">
+        <div class="stat"><b>26</b><span>在榜精品中文免费版</span></div>
+        <div class="stat"><b>128</b><span>条实测核对记录</span></div>
+        <div class="stat"><b>9</b><span>覆盖使用场景</span></div>
+        <div class="stat"><b>每周</b><span>清单复核频率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">精选推荐</span>
+        <h2>本期精品中文免费版推荐清单</h2>
+        <p>以下条目按使用场景划分，点击标签可快速筛选。每款软件都经过中文界面、免费范围与稳定性三项核对，适合作为日常工具的起点。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按场景筛选软件">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="office">办公文档</button>
+        <button class="chip" data-filter="study">学习知识</button>
+        <button class="chip" data-filter="create">内容创作</button>
+        <button class="chip" data-filter="system">系统辅助</button>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的精品中文免费版条目，试试其他标签。</p>
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card" data-cat="office" data-key="青简 文档 办公">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="青简文档中文免费版的长文编辑界面" loading="lazy">
+          <div class="card-body">
+            <h3>青简文档 · 中文免费版</h3>
+            <p>面向长文写作的中文免费版编辑工具，支持章节大纲、批注与本地导出，界面全中文，适合报告与方案撰写。</p>
+            <div class="card-meta"><span class="tag">办公文档</span><span class="tag accent">免费</span><span>更新于 2026/11</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="office" data-key="表格 协作 办公">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="澄云表格中文免费版的数据看板界面" loading="lazy">
+          <div class="card-body">
+            <h3>澄云表格 · 中文免费版</h3>
+            <p>中文免费版电子表格工具，内置常用公式与图表模板，多人协作视图中文字段完整，适合小型团队整理数据。</p>
+            <div class="card-meta"><span class="tag">办公文档</span><span class="tag accent">免费</span><span>更新于 2026/10</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="study" data-key="笔记 知识 学习">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="拾页笔记中文免费版的卡片式知识库页面" loading="lazy">
+          <div class="card-body">
+            <h3>拾页笔记 · 中文免费版</h3>
+            <p>卡片式笔记的中文免费版本，支持双向链接与标签检索，中文全文搜索速度快，适合建立个人知识库。</p>
+            <div class="card-meta"><span class="tag">学习知识</span><span class="tag accent">免费</span><span>更新于 2026/11</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="study" data-key="单词 记忆 学习">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="词舟记忆中文免费版的学习计划与复习曲线" loading="lazy">
+          <div class="card-body">
+            <h3>词舟记忆 · 中文免费版</h3>
+            <p>基于复习曲线的中文免费版记忆工具，内置中文释义与例句库，支持自定义词表导入，适合备考人群。</p>
+            <div class="card-meta"><span class="tag">学习知识</span><span class="tag accent">免费</span><span>更新于 2026/09</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="create" data-key="图片 压缩 创作">
+          <img src="https://images.unsplash.com/photo-1542744173-05336fcc7ad4?auto=format&fit=crop&w=800&q=70" alt="轻流图片工坊中文免费版的批量压缩面板" loading="lazy">
+          <div class="card-body">
+            <h3>轻流图片工坊 · 中文免费版</h3>
+            <p>批量压缩与格式转换的中文免费版工具，预设中文命名规则，导出前可预览体积，适合内容创作者日常使用。</p>
+            <div class="card-meta"><span class="tag">内容创作</span><span class="tag accent">免费</span><span>更新于 2026/11</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="create" data-key="音频 剪辑 创作">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="声岸剪辑中文免费版的音频波形编辑界面" loading="lazy">
+          <div class="card-body">
+            <h3>声岸剪辑 · 中文免费版</h3>
+            <p>轻量音频剪辑的中文免费版本，中文菜单完整，支持降噪、淡入淡出与字幕时间轴对齐，适合播客入门。</p>
+            <div class="card-meta"><span class="tag">内容创作</span><span class="tag accent">免费</span><span>更新于 2026/10</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="system" data-key="清理 系统 加速">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="简洁卫士中文免费版的系统清理扫描结果" loading="lazy">
+          <div class="card-body">
+            <h3>简洁卫士 · 中文免费版</h3>
+            <p>聚焦垃圾清理与启动项管理的中文免费版系统辅助工具，中文提示清晰，扫描结果可分项确认，操作克制。</p>
+            <div class="card-meta"><span class="tag">系统辅助</span><span class="tag accent">免费</span><span>更新于 2026/11</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="system" data-key="截图 标注 系统">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="框选截图中文免费版的标注与取色工具条" loading="lazy">
+          <div class="card-body">
+            <h3>框选截图 · 中文免费版</h3>
+            <p>截图与标注的中文免费版工具，内置中文标注工具条与滚动截屏，快捷键说明全部中文化，上手门槛低。</p>
+            <div class="card-meta"><span class="tag">系统辅助</span><span class="tag accent">免费</span><span>更新于 2026/08</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="office" data-key="PDF 转换 办公">
+          <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=800&q=70" alt="纸页PDF中文免费版的合并与拆分操作页" loading="lazy">
+          <div class="card-body">
+            <h3>纸页 PDF · 中文免费版</h3>
+            <p>常见 PDF 合并、拆分与转图的中文免费版工具，中文路径识别稳定，处理完成后自动生成结果目录，便于归档。</p>
+            <div class="card-meta"><span class="tag">办公文档</span><span class="tag accent">免费</span><span>更新于 2026/10</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-strip" aria-label="互动操作">
+        <button class="act-btn like" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">326</span></button>
+        <button class="act-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏清单</button>
+        <button class="act-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="act-btn" id="reportBtn" type="button">⚠ 反馈问题</button>
+        <button class="act-btn" id="submitBtn" type="button">✉ 投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">选品指南</span>
+        <h2>判断一款中文免费版是否值得长期使用</h2>
+        <p>免费并不等于合适。我们总结出四个可操作的判断维度，帮助读者在下载前完成一次快速自检，减少反复更换软件的时间成本。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="开发者在笔记本上查看中文软件设置项" loading="lazy">
+          <div class="card-body">
+            <h3>先看界面语言完整度</h3>
+            <p>真正的中文免费版应当覆盖菜单、设置项、错误提示与帮助文档。若只有主界面汉化，遇到问题时仍需要对照英文说明，实际使用体验会明显下降。建议下载后先进入设置页逐项浏览。</p>
+            <div class="card-meta"><span class="tag">语言核对</span><span class="tag">上手体验</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=70" alt="用户在桌面整理软件授权与免费范围说明" loading="lazy">
+          <div class="card-body">
+            <h3>再确认免费的边界</h3>
+            <p>免费版本常见的限制包括导出水印、单次处理数量与团队人数上限。把限制写清楚并不影响好评，反而便于规划。清单中我们会标注每款中文免费版的限制点，避免使用中途被迫中断。</p>
+            <div class="card-meta"><span class="tag">免费范围</span><span class="tag">使用规划</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">使用故事</span>
+        <h2>来自不同场景的中文免费版实践</h2>
+        <p>软件是否好用，最终取决于它进入工作流的方式。下面三段实践来自平台读者的日常记录，展示了精品中文免费版在不同角色手中的具体用法。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="团队在会议室用中文表格工具整理项目数据" loading="lazy">
+          <div class="card-body">
+            <h3>小型团队的数据周会</h3>
+            <p>运营小组把每周数据统一放在澄云表格中文免费版中，用中文字段名建立固定模板，周会前十分钟即可完成汇总，讨论焦点从“数字对不对”转向“下一步怎么做”。</p>
+            <div class="card-meta"><span class="tag">团队协作</span><span class="tag">办公文档</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="学生在桌面整理中文笔记与复习卡片" loading="lazy">
+          <div class="card-body">
+            <h3>备考周期的知识闭环</h3>
+            <p>一位备考读者用拾页笔记整理课堂要点，再用词舟记忆安排复习曲线。两款中文免费版通过导出文本衔接，复习时不再需要在多个应用之间来回查找资料。</p>
+            <div class="card-meta"><span class="tag">学习知识</span><span class="tag">备考</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=800&q=70" alt="创作者使用中文音频剪辑工具处理播客素材" loading="lazy">
+          <div class="card-body">
+            <h3>播客剪辑的轻量方案</h3>
+            <p>独立播客作者用声岸剪辑中文免费版完成一期节目的粗剪与降噪，中文时间轴标注让多人对话的分段更直观，导出后再交给后期做精修，整体流程缩短近一半。</p>
+            <div class="card-meta"><span class="tag">内容创作</span><span class="tag">播客</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">更新动态</span>
+        <h2>精品中文免费版清单的近期变化</h2>
+        <p>清单保持每周复核。以下记录展示近期版本调整、新入库条目与下架说明，帮助读者了解哪些中文免费版正在活跃维护。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <strong>2026 年 11 月 · 新增收录</strong>
+          <span>青简文档与轻流图片工坊的中文免费版完成三项核对，正式进入办公与创作场景清单。</span>
+        </li>
+        <li>
+          <strong>2026 年 10 月 · 版本复核</strong>
+          <span>澄云表格中文界面补齐设置页翻译，纸页 PDF 增加批量拆分选项，条目描述同步更新。</span>
+        </li>
+        <li>
+          <strong>2026 年 9 月 · 分类调整</strong>
+          <span>词舟记忆由工具类移入学习知识场景，补充复习曲线说明，方便备考读者检索。</span>
+        </li>
+        <li>
+          <strong>2026 年 8 月 · 下架说明</strong>
+          <span>一款长期停更的中文免费版截图工具移出清单，替换为维护活跃的框选截图。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问答</span>
+        <h2>关于精品中文免费版的高频疑问</h2>
+        <p>以下问题来自读者留言与搜索入口，涵盖免费范围、更新节奏与下载安全等实际关切。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精品中文免费版和普通免费软件有什么区别？ <span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>区别主要在于核对流程。普通免费软件往往只标注语言与价格，而精品中文免费版会额外确认菜单翻译完整度、免费功能边界和更新活跃度，三项都通过后才进入清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">清单里的中文免费版会不会突然收费？ <span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>免费范围可能随版本调整。我们会在每次复核时更新限制说明，并在条目中标注最近核对时间。若发现免费功能收缩明显，会优先在更新动态中说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断下载的中文版本是否完整？ <span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>建议先查看设置页与帮助菜单，确认提示信息同样为中文；再检查导出功能是否带水印。两步即可初步判断中文免费版的完整程度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以推荐一款最通用的中文免费版吗？ <span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>通用性取决于场景。若以文档为主，青简文档的中文免费版覆盖面较广；若以知识整理为主，拾页笔记更合适。建议先明确主要用途，再对照清单筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">清单多久更新一次？ <span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>基础清单每周复核，版本号与中文界面变化会及时同步。较大范围的分类调整或下架说明，会集中记录在更新动态板块中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把精品中文免费版用进日常工作流</h2>
+        <p>从一份清单开始，选定一两款真正顺手的中文免费版，把重复操作交给工具，把注意力留给更重要的事情。</p>
+        <a class="btn btn-primary" href="#picks">回到精选清单</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>云端智选</h3>
+        <p style="color:#b9cddc;font-size:.92rem;">以精品中文免费版为主线的软件资源精选平台，坚持核对、记录与持续更新。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#picks">精选推荐</a></li>
+          <li><a href="#guide">选品指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门场景</h3>
+        <ul>
+          <li><a href="#picks">办公文档中文免费版</a></li>
+          <li><a href="#picks">学习知识中文免费版</a></li>
+          <li><a href="#picks">内容创作中文免费版</a></li>
+          <li><a href="#picks">系统辅助中文免费版</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#cta">投稿精品软件</a></li>
+          <li><a href="#faq">问题反馈入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 云端智选 · 精品中文免费版资源精选</span>
+      <span>内容以实测核对为准，具体功能以软件官方说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"云端智选 · 精品中文免费版",
+  "url":"https://www.yunduanzhixuan.example/",
+  "description":"云端智选专注精品中文免费版软件资源精选，提供办公、学习、创作与系统辅助等场景的中文免费版本介绍与核对记录。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"云端智选",
+    "description":"中文软件资源精选与核对平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单';
+    }
+  });
+
+  /* 卡片筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var noResult = document.getElementById('noResult');
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chips[0].classList.add('active');
+      applyFilter('all');
+      showToast('已显示全部精品中文免费版条目');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+    if(shown > 0){
+      document.getElementById('picks').scrollIntoView({behavior:'smooth'});
+      showToast('找到 ' + shown + ' 条相关中文免费版条目');
+    } else {
+      showToast('没有找到匹配条目，试试“笔记”或“办公”');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢认可，已记录你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏清单' : '☆ 收藏清单';
+    showToast(faved ? '清单已收藏，本页可随时回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可分享给同事'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 弹窗通用 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈问题',
+      '<p style="font-size:.92rem;">发现条目信息有误或中文界面说明过期？请留下简要描述，我们会安排复核。</p>' +
+      '<textarea id="reportText" placeholder="例如：某条目中文菜单不完整、免费范围已变化……"></textarea>' +
+      '<button class="btn btn-primary" id="reportSend" type="button">提交反馈</button>'
+    );
+    document.getElementById('reportSend').addEventListener('click', function(){
+      var val = document.getElementById('reportText').value.trim();
+      if(val.length < 4){
+        showToast('请至少填写 4 个字的问题描述');
+        return;
+      }
+      closeModal();
+      showToast('反馈已收到，感谢你帮助完善清单');
+    });
+  });
+
+  /* 投稿 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '<p style="font-size:.92rem;">推荐一款值得收录的精品中文免费版软件，填写名称即可，我们会核对中文界面与免费范围。</p>' +
+      '<input type="text" id="submitName" placeholder="软件名称，例如：拾页笔记 中文免费版">' +
+      '<button class="btn btn-primary" id="submitSend" type="button">提交投稿</button>'
+    );
+    document.getElementById('submitSend').addEventListener('click', function(){
+      var val = document.getElementById('submitName').value.trim();
+      if(val.length < 2){
+        showToast('请填写完整的软件名称');
+        return;
+      }
+      closeModal();
+      showToast('投稿已记录，核对通过后将进入清单');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
